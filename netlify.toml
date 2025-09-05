@@ -1,0 +1,17 @@
+## Netlify configuration for building and deploying the DripSocial app
+
+[build]
+  # Install dependencies and build the Vite project
+  command = "npm install && npm run build"
+
+  # Directory to publish. Vite outputs the production build to the 'dist' folder by default
+  publish = "dist"
+
+  # Set the Node.js version used during the build
+  # node_version = "18"
+
+## Redirect all requests to the SPA's entry point for client‑side routing
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
